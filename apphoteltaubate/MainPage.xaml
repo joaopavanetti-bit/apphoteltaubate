@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="apphoteltaubate.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="App Hotel Taubaté"
+                   FontSize="30"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <Image Source="dotnet_bot.png"
+                   HeightRequest="120"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Nome do Hóspede"/>
+            <Entry x:Name="txtNome"
+                   Placeholder="Digite seu nome"/>
+
+            <Label Text="Data da Reserva"/>
+            <DatePicker x:Name="dataReserva"
+                        Format="dd/MM/yyyy"/>
+
+            <Label Text="Tipo de Quarto"/>
+            <Picker x:Name="pickerQuarto"
+                    Title="Escolha um quarto">
+                <Picker.Items>
+                    <x:String>Simples</x:String>
+                    <x:String>Duplo</x:String>
+                    <x:String>Luxo</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label x:Name="lblHospedes"
+                   Text="Quantidade de Hóspedes: 1"/>
+
+            <Stepper Minimum="1"
+                     Maximum="5"
+                     Increment="1"
+                     Value="1"
+                     ValueChanged="Stepper_ValueChanged"/>
+
+            <Button Text="Reservar"
+                    Clicked="Reservar_Clicked"/>
+
+            <Button Text="Sobre"
+                    Clicked="Sobre_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
